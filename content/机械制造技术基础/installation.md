@@ -1,9 +1,9 @@
 ---
-title:
+title: 安装
 aliases:
 tags:
 description:
-permalink: installation
+permalink:
 ---
 在[[工序]]中，工件的工作位置需要重新装夹，每一次[[装夹]]后完成的一部分[[工艺过程]]叫做安装。
 
