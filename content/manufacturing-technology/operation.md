@@ -1,9 +1,10 @@
 ---
-title:
+title: 工序
 aliases:
+  - 工序
 tags:
 description:
-permalink: operation
+permalink:
 ---
 
 
