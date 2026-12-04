@@ -1,0 +1,3 @@
+quartz是无法对permalink转换为url的
+所以需要将文件命名为英文 然后用title属性显示成中文在页面
+文件夹的话 在文件夹下创建index.md加上title属性就可以了

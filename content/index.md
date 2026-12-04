@@ -1,5 +1,5 @@
 ---
-title: 概念词条
+title:
 aliases:
 tags:
 description:
